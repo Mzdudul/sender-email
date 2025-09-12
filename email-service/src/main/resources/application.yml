@@ -13,5 +13,13 @@ spring:
       hibernate:
       dialect: org.hibernate.dialect.PostgreSQLDialect
 
+  rabbitmq:
+    addresses: amqps://leopard.lmq.cloudamqp.com:5671
+    username: ejfxkjnf
+    password: wbmJDiDdvmdXKcybrRCWu9E5SU0b1F5P
+    virtual-host: ejfxkjnf
+    ssl:
+      enabled: true
+
 server:
   port: 8080

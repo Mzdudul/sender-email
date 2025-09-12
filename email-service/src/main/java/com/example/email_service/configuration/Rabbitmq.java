@@ -1,15 +1,16 @@
 package com.example.email_service.configuration;
 
+import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 
-import com.rabbitmq.client.AMQP.Queue;
-
+import org.springframework.amqp.core.Queue;
 @Configuration
 public class Rabbitmq {
-    private final String queueName = "email-queue";
+   private static final String queueName = "email-queue";
 
-    public Queue queue(){
-    return new Queue();
+    @Bean
+    public Queue emailQueue() {
+        return new Queue(queueName, true); 
     }
 
     

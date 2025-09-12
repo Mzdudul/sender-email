@@ -6,7 +6,7 @@ import org.springframework.stereotype.Component;
 
 @Component
 public class EmailConsumer {
-    @RabbitListener
+    @RabbitListener(queues =  "email-queue")
     public void listenEmail(@Payload String string){    
         System.out.println(string);
     }
